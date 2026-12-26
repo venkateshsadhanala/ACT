@@ -17,4 +17,5 @@ public class ACTEntity {
 	private String address;
 	private String email;
 	private String street;
+	private String village;
 }
